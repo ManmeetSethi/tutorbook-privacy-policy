@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TutorBook Privacy Policy</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<main>
+  <h1>TutorBook Privacy Policy</h1>
+  <p class="muted"><strong>Last updated:</strong> 1 July 2026</p>
+
+  <p>
+    TutorBook is a mobile app for private tuition teachers in India. It is a digital register:
+    teachers record their students, mark attendance, enter exam marks, track monthly fees, and
+    send updates to students' parents. This policy explains what data TutorBook collects, why we
+    collect it, who we share it with, how long we keep it, and how you can contact us or request
+    deletion.
+  </p>
+
+  <div class="summary">
+    <p>
+      TutorBook is operated by <strong>Manmeet Sethi as an individual developer</strong>, based in
+      India. For privacy questions or data requests, contact us on WhatsApp or email
+      <a href="mailto:m20sethi@gmail.com">m20sethi@gmail.com</a>.
+    </p>
+  </div>
+
+  <h2>1. Who this policy is for</h2>
+  <p>There are two groups of people whose data this app handles:</p>
+  <ul>
+    <li><strong>You, the teacher</strong> — the person who installs TutorBook, signs in, and uses the app.</li>
+    <li>
+      <strong>Students and their parents</strong> — people whose details <strong>you</strong> enter
+      into TutorBook (student names, parent phone numbers, fees, attendance, marks). You are
+      responsible for the details you enter about these third parties. This policy explains how the
+      app processes that data on your behalf; you remain responsible for having the right to share
+      parents' phone numbers with the app and for how you message them.
+    </li>
+  </ul>
+
+  <h2>2. Data We Collect</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Data category</th>
+        <th>Examples</th>
+        <th>Why we use it</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Account / session data</td>
+        <td>An anonymous Firebase user identifier created for your device; optional teacher phone number you enter</td>
+        <td>To create an account session, keep your data private to your account, protect paid access, and let us contact you for support. No email, password, or name is required to sign in.</td>
+      </tr>
+      <tr>
+        <td>Tuition profile data</td>
+        <td>Your tuition/coaching name, optional teacher phone number</td>
+        <td>To label your register and to identify your tuition in messages sent to parents.</td>
+      </tr>
+      <tr>
+        <td>Student and parent data</td>
+        <td>Student names, <strong>parent (guardian) phone numbers</strong>, monthly fee amount, batch/class</td>
+        <td>To run your register, calculate fees, and send attendance/exam/fee messages to the correct parent. Parent phone numbers are personal data of third parties that <strong>you</strong> enter.</td>
+      </tr>
+      <tr>
+        <td>Attendance, marks, and fee records</td>
+        <td>Daily attendance, exam marks, fee paid/pending status, month</td>
+        <td>Core register features — the reason the app exists.</td>
+      </tr>
+      <tr>
+        <td>Payment and subscription data</td>
+        <td>Subscription ID, selected plan, payment status, billing period</td>
+        <td>To create, verify, renew, and cancel your paid subscription and unlock access. We do <strong>not</strong> store card, UPI, bank, or other payment-instrument details — those are handled by Razorpay (see Section 5).</td>
+      </tr>
+      <tr>
+        <td>Product analytics and session replay</td>
+        <td>Screens viewed, buttons tapped, feature usage, and <strong>session recordings</strong> of your in-app activity</td>
+        <td>To understand how teachers use the app, find drop-off points, diagnose problems, and improve the product. See Section 4 for important detail on session replay.</td>
+      </tr>
+      <tr>
+        <td>Diagnostics / crash data</td>
+        <td>Crash logs, error traces, device model, operating system version, app version</td>
+        <td>To find bugs and keep the app reliable.</td>
+      </tr>
+      <tr>
+        <td>Device and advertising identifiers</td>
+        <td>Google Advertising ID (GAID) and related app-event identifiers</td>
+        <td>Used by the Meta SDK for advertising attribution and measurement (see Section 4).</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    TutorBook does <strong>not</strong> collect precise location, contacts, calendar, photos, or
+    microphone/camera data for its core features.
+  </p>
+
+  <h2>3. How We Use Data</h2>
+  <ul>
+    <li>Provide the core register: students, attendance, marks, and fees.</li>
+    <li>Sign you in with an anonymous account and keep each teacher's data private to their own account.</li>
+    <li>Send attendance and exam-result messages to parents, and help you send fee reminders (see Section 6).</li>
+    <li>Create, verify, and manage your paid subscription.</li>
+    <li>Measure product usage, diagnose issues, and improve the app.</li>
+    <li>Monitor reliability and fix crashes.</li>
+    <li>Measure the effectiveness of our advertising (see Meta, Section 4).</li>
+  </ul>
+  <p><strong>We do not sell your personal data, and we do not sell students' or parents' data.</strong></p>
+
+  <h2>4. Third-Party Services and Sharing</h2>
+  <p>
+    We share data only with the service providers needed to run TutorBook. Each processes data under
+    its own terms and privacy policy, and may process data in India or in other countries where its
+    infrastructure operates.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Provider</th>
+        <th>What is shared / processed</th>
+        <th>Purpose</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Google / Firebase</strong></td>
+        <td>Anonymous authentication identifier; all register data (tuition profile, students, parent phone numbers, attendance, marks, fees) stored in Firestore, scoped to your account</td>
+        <td>Anonymous sign-in, secure cloud storage of your register, and app backend.</td>
+      </tr>
+      <tr>
+        <td><strong>PostHog</strong></td>
+        <td>Product analytics events and <strong>unmasked session replays</strong> of your in-app activity</td>
+        <td>Product analytics and session replay to diagnose issues and improve the app. <strong>Session replay is enabled and recordings are not masked</strong> — text you type, on-screen values (including student names, parent phone numbers, fees, and marks visible on screen during a session), and images are captured as shown. We use these recordings only to understand and improve app usage.</td>
+      </tr>
+      <tr>
+        <td><strong>Sentry</strong></td>
+        <td>Crash logs, error traces, device model, OS version, app version</td>
+        <td>Crash reporting and error diagnostics.</td>
+      </tr>
+      <tr>
+        <td><strong>Meta (Facebook)</strong></td>
+        <td>Google Advertising ID (GAID) and app-event signals such as app open, registration, and purchase</td>
+        <td>Advertising attribution and measurement for our ad campaigns. The Meta SDK collects the advertising identifier. This is declared in our Google Play Data Safety section and Advertising ID declaration.</td>
+      </tr>
+      <tr>
+        <td><strong>MSG91</strong></td>
+        <td>Parent phone numbers and the message content (student name, tuition name, absence/exam details) for the specific parents you choose to message</td>
+        <td>Server-side bulk delivery of absence and exam-result WhatsApp messages to parents you select.</td>
+      </tr>
+      <tr>
+        <td><strong>Razorpay</strong></td>
+        <td>Subscription and payment status; payment details are collected by Razorpay directly</td>
+        <td>Paid subscription checkout, billing, and payment verification.</td>
+      </tr>
+      <tr>
+        <td><strong>Expo</strong></td>
+        <td>App build/runtime services and native modules</td>
+        <td>App delivery and runtime.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Session replay — plain-language note</h3>
+  <p>
+    TutorBook records <strong>session replays</strong> of how the app is used. These recordings are
+    <strong>not masked</strong>: content shown on your screen during a session — which can include
+    student names, parent phone numbers, fees, and marks — may appear in the recording. We use these
+    recordings only internally, to understand usage and fix problems, and we share them only with
+    PostHog as our analytics processor. If you do not want your sessions recorded, contact us at
+    <a href="mailto:m20sethi@gmail.com">m20sethi@gmail.com</a>.
+  </p>
+
+  <h3>Advertising ID</h3>
+  <p>
+    TutorBook includes the Meta SDK, which collects your device's <strong>Google Advertising ID
+    (GAID)</strong> for advertising attribution and measurement. You can reset or limit this
+    identifier at any time in your device's <strong>Settings → Google → Ads</strong>.
+  </p>
+
+  <h2>5. Payments</h2>
+  <p>
+    Paid subscription checkout is handled by <strong>Razorpay</strong>. Razorpay may collect payment
+    details such as UPI, card, bank, billing, or transaction information under its own terms and
+    privacy policy. TutorBook stores only your subscription identifier and status — it does
+    <strong>not</strong> store card, UPI, bank, or payment-instrument details.
+  </p>
+  <div class="summary">
+    <p>
+      <strong>Note (current release):</strong> For the first Play Store review, the paywall is
+      <strong>turned off</strong> and no payment is required to use the app. Razorpay runs in test
+      mode only. When paid subscriptions are enabled in a later release, this section and the Data
+      Safety mapping apply.
+    </p>
+  </div>
+
+  <h2>6. Messaging Parents</h2>
+  <p>TutorBook helps you send two kinds of messages to parents:</p>
+  <ul>
+    <li>
+      <strong>Absence and exam-result updates</strong> are sent in bulk through <strong>MSG91</strong>
+      (a WhatsApp business messaging provider) to the parent phone numbers you have entered, for the
+      students you select. The message is sent from a shared business sender number and identifies
+      your tuition.
+    </li>
+    <li>
+      <strong>Fee reminders</strong> are sent from <strong>your own WhatsApp</strong>. TutorBook opens
+      WhatsApp with a pre-filled message using a <code>wa.me</code> deep link; you review and send it
+      yourself. TutorBook does not send fee reminders on a server on your behalf.
+    </li>
+  </ul>
+  <p>
+    You are responsible for having a legitimate basis to contact parents and for the accuracy of the
+    phone numbers you enter. You can remove any parent phone number in the app, which stops future
+    messages to that number.
+  </p>
+
+  <h2>7. Data Retention and Deletion</h2>
+  <ul>
+    <li><strong>Register data</strong> (tuition profile, students, parent phone numbers, attendance, marks, fees) is stored in your account in Firebase Firestore for as long as your account is active, so you can keep using your register across sessions and devices.</li>
+    <li><strong>Subscription records</strong> may be retained while your subscription or account is active and as needed for legal, tax, accounting, fraud-prevention, or dispute-resolution purposes.</li>
+    <li><strong>Analytics, session replay, and crash data</strong> are retained per our providers' standard retention windows and used only for diagnostics and improvement.</li>
+  </ul>
+  <p>
+    <strong>Account and data deletion.</strong> You can request deletion of your account and all
+    associated register data — including student and parent details you entered — by emailing or
+    messaging <a href="mailto:m20sethi@gmail.com">m20sethi@gmail.com</a>, or by using the in-app
+    reset (see our <a href="delete-account/">Account and Data Deletion</a> page). We will delete your
+    account-scoped data within a reasonable period, except where we must retain limited records for
+    legal or tax reasons. You can also stop all local processing by uninstalling the app.
+  </p>
+
+  <h2>8. Security</h2>
+  <p>
+    We use encryption <strong>in transit</strong> (HTTPS/TLS) for all data sent between the app and
+    our providers, and account-scoped access controls so that each teacher's register is readable and
+    writable only from their own account. Payment credentials are handled by Razorpay and are not
+    stored on TutorBook's servers.
+  </p>
+
+  <h2>9. Your Choices and Rights</h2>
+  <ul>
+    <li>Request access to, correction of, or deletion of your data by contacting us.</li>
+    <li>Withdraw consent and stop using the app at any time by uninstalling.</li>
+    <li>Remove any student or parent record you entered, at any time, inside the app.</li>
+    <li>Reset or limit your Advertising ID in your device settings.</li>
+    <li>Opt out of session recording by contacting us.</li>
+  </ul>
+
+  <h2>10. Children's Data</h2>
+  <p>
+    TutorBook is intended for use by <strong>adult tuition teachers</strong>, not by children, and it
+    is not directed to children as users.
+  </p>
+  <p>
+    However, teachers enter data <strong>about</strong> students, some of whom may be minors, and
+    enter <strong>parent/guardian phone numbers</strong>. The app is designed so that the contact
+    details it uses for messaging are the <strong>parent's or guardian's</strong> phone number — not
+    a child's. TutorBook does not knowingly collect a child's own contact details or use them for
+    advertising. If you believe a child's personal data has been provided to us in error, contact us
+    at <a href="mailto:m20sethi@gmail.com">m20sethi@gmail.com</a> and we will remove it.
+  </p>
+
+  <h2>11. Changes to This Policy</h2>
+  <p>
+    We may update this policy when the app, our providers, or legal requirements change. The updated
+    version will be posted at this policy's public URL with a new "Last updated" date.
+  </p>
+
+  <h2>12. Contact</h2>
+  <p>
+    Operator: <strong>Manmeet Sethi, individual developer</strong><br />
+    Country: India<br />
+    Privacy and support: WhatsApp or email <a href="mailto:m20sethi@gmail.com">m20sethi@gmail.com</a>
+  </p>
+
+  <h2>Related Pages</h2>
+  <p>
+    <a href="terms-and-conditions.html">Terms and Conditions</a><br />
+    <a href="cancellation-and-refund.html">Cancellation and Refund</a><br />
+    <a href="delete-account/">Account and Data Deletion</a><br />
+    <a href="contact-us.html">Contact Us</a>
+  </p>
+</main>
+</body>
+</html>
